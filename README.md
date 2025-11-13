@@ -21,18 +21,29 @@ A privacy-first, deterministic data cleaning agent for PowerSchool SIS data.
 
 ## Quick Start
 
+### Try the Demo (30 seconds)
+
 ```bash
 # Install dependencies
 pip install -r requirements.txt
 
-# Configure (edit config/settings.yaml)
+# Run interactive demo with 500 synthetic students
+python demo/run_demo.py
+```
+
+This will generate 500 synthetic students with realistic quality issues and show you the janitor in action!
+
+### Use with Your Data
+
+```bash
+# Configure (optional)
 cp config/settings.example.yaml config/settings.yaml
 
-# Run the janitor
+# Run the janitor on your PowerSchool export
 python -m powerschool_janitor clean --input data/raw/students.csv --output data/clean/
 
 # View the report
-cat data/reports/cleaning_report_*.md
+cat data/clean/report_*.md
 ```
 
 ## Architecture
@@ -49,22 +60,42 @@ powerschool_janitor/
 
 ## Example Workflow
 
+### Interactive Demo
+
+```bash
+# Generate 500 synthetic students with quality issues
+python demo/generate_demo_data.py
+
+# Run the janitor
+python -m powerschool_janitor clean \
+  --input demo/demo_students_500.csv \
+  --type students \
+  --output demo/output
+
+# Compare before/after
+./demo/compare_before_after.sh
+```
+
+### Python API
+
 ```python
 from powerschool_janitor import JanitorAgent
 
 # Initialize
-janitor = JanitorAgent(config_path="config/settings.yaml")
+janitor = JanitorAgent()
 
 # Run cleaning pipeline
-results = janitor.clean_data(
+result = janitor.clean_data(
     input_path="data/raw/students.csv",
-    data_type="students"
+    data_type="students",
+    output_dir="data/clean"
 )
 
 # Review results
-print(f"Cleaned {results.records_processed} records")
-print(f"Found {results.issues_count} issues")
-print(f"Report saved to: {results.report_path}")
+print(result.summary())
+print(f"Cleaned: {result.records_cleaned}")
+print(f"Failed: {result.records_failed}")
+print(f"Issues: {result.errors_count} errors, {result.warnings_count} warnings")
 ```
 
 ## Privacy & Safety
