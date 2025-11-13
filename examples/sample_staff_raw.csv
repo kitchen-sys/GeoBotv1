@@ -1,0 +1,6 @@
+teachernumber,last_name,first_name,email_addr,status,hire_date,schoolid
+T001,THOMPSON,Jennifer,JENNIFER.THOMPSON@SCHOOL.EDU,1,08/15/2015,1
+T002,rodriguez,Carlos,carlos.rodriguez@school.edu,1,2018-09-01,1
+T003,  Wilson  ,Amy,,1,08-20-2019,1
+T004,Chen,David,david.chen@SCHOOL.edu,2,07/01/2020,1
+T005,patel,PRIYA,priya.patel@school.edu,1,2021/08/15,1

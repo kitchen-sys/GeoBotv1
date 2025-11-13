@@ -1,0 +1,11 @@
+student_number,state_studentnumber,last_name,first_name,middle_name,dob,grade_level,gender,home_phone,student_email,street,city,state,zip,enroll_status,entrydate,exitdate
+12345,CA12345,SMITH,JOHN,A,01/15/2010,8,M,(555) 555-1234,john.smith@school.edu,123 Main St,Springfield,ca,12345,0,08/15/2023,
+12346,CA12346,johnson,sarah,,2011-03-22,7,F,555-555-5678,SARAH.JOHNSON@SCHOOL.EDU,456 Oak Ave,Springfield,CA,12345-6789,0,08/15/2023,
+12347,,Garcia,Maria,Elena,03/10/2009,9,F,5555559999,,789 Pine Rd,Springfield,ca,12345,0,2023-08-15,
+12348,CA12348,LEE,  DAVID  ,,15/05/2012,6,M,555.555.1111,david.lee@school.edu,321 Elm St,Springfield,CA,123456789,0,08-15-2023,
+12349,CA12349,Williams,Emma,Grace,2008-07-20,10,F,1234567890,emma.williams@school.edu,654 Maple Dr,Springfield,California,12345,0,08/15/2023,
+12350,CA12350,Brown,Michael,,2013-12-01,5,M,(555)555-7777,michael.brown@school.edu,987 Cedar Ln,Springfield,CA,12345,0,08/15/2023,
+12351,CA12351,Davis,olivia,rose,2010/06/18,8,F,555 555 8888,OLIVIA.DAVIS@SCHOOL.EDU,147 Birch St,Springfield,ca,12345-6789,0,08/15/2023,
+12352,,Martinez,JAMES,Robert,2011-09-30,7,M,,james.martinez@school.edu,258 Spruce Ave,Springfield,CA,12345,0,08/15/2023,
+12353,CA12353,Anderson,Sophia,Marie,2009-02-14,9,F,555-555-9999,sophia.anderson@school.edu,369 Willow Rd,Springfield,CA,12345,2,08/01/2024,
+12354,CA12354,Taylor,  noah  ,,2012-11-05,6,M,5555551234,noah.taylor@school.edu,741 Ash Dr,Springfield,ca,12345,1,08/15/2023,06/01/2024

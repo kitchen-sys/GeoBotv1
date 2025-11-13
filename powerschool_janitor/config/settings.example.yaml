@@ -1,0 +1,75 @@
+# PowerSchool Data Janitor Configuration
+# Copy this to settings.yaml and customize for your environment
+
+# PowerSchool API settings (optional - for direct API access)
+powerschool:
+  enabled: false
+  base_url: "https://your-school.powerschool.com"
+  client_id: "your_client_id"
+  client_secret: "your_client_secret"
+  verify_ssl: true
+
+# Cleaning rules
+cleaning:
+  # Phone number format (US default)
+  phone_format: "10_digit"  # 10_digit, international
+
+  # Date format for output
+  date_format: "%Y-%m-%d"  # ISO format
+
+  # State code validation
+  validate_state_codes: true
+  allowed_states:
+    - "CA"
+    - "NY"
+    - "TX"
+    # Add your state(s)
+
+  # Grade levels
+  min_grade: -1  # Pre-K
+  max_grade: 12
+
+# Validation rules
+validation:
+  # Age ranges for students (years)
+  min_age: 4
+  max_age: 20
+
+  # Fail on critical errors
+  fail_on_critical: true
+
+  # Check for duplicates
+  check_duplicates: true
+
+# Reporting
+reporting:
+  # Include record IDs in reports (may contain PII)
+  include_record_ids: false
+
+  # Use LLM for explanations
+  use_llm_explanations: false
+
+  # Anthropic API key (or set ANTHROPIC_API_KEY env var)
+  anthropic_api_key: ""
+
+# Privacy settings
+privacy:
+  # FERPA compliance mode (extra strict)
+  ferpa_mode: true
+
+  # Fields to never include in reports
+  exclude_from_reports:
+    - "ssn"
+    - "student_ssn"
+    - "password"
+
+# Output settings
+output:
+  # CSV encoding
+  encoding: "utf-8"
+
+  # Date format in output CSVs
+  csv_date_format: "%Y-%m-%d"
+
+  # Include cleaning metadata in output
+  include_metadata: true

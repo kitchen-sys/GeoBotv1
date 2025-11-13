@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (IMPORTANT: never commit raw data)
+data/raw/*.csv
+data/clean/*.csv
+data/reports/*.md
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+!data/reports/.gitkeep
+
+# Environment and secrets
+.env
+config/settings.yaml
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
