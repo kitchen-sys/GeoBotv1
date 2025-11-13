@@ -1,0 +1,9 @@
+# Generated demo data and outputs
+demo_students_*.csv
+output/
+
+# Keep the generator scripts
+!generate_demo_data.py
+!run_demo.py
+!compare_before_after.sh
+!README.md
