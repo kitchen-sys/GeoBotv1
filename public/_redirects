@@ -1,0 +1,5 @@
+# Netlify redirects file
+# https://docs.netlify.com/routing/redirects/
+
+# SPA fallback
+/*    /index.html   200
