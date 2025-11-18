@@ -105,6 +105,23 @@ print(f"Issues: {result.errors_count} errors, {result.warnings_count} warnings")
 - **Audit trail** - Every change is logged and reversible
 - **Human review required** - Agent never writes back to SIS directly
 
+## Portfolio Website
+
+This repository includes a modern portfolio website showcasing this and other projects. The site is ready to deploy to Netlify and includes:
+
+- Responsive design that works on all devices
+- Project showcase featuring the PowerSchool Janitor Agent
+- Links to GitHub, AI models, and Discord
+- Modern animations and interactive elements
+
+See [PORTFOLIO.md](PORTFOLIO.md) for deployment instructions and customization guide.
+
+**Quick Deploy:**
+```bash
+# The portfolio site is in the public/ directory
+# Deploy to Netlify by connecting this repo or dragging the public/ folder
+```
+
 ## License
 
 MIT
