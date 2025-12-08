@@ -3,176 +3,340 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio showcasing AI projects, PowerSchool tools, and development work">
-    <title>My Portfolio | AI & Development Projects</title>
+    <meta name="description" content="Kyzlo Labs: event-driven quant and sports analytics platform built on hexagonal architecture.">
+    <title>Kyzlo Labs | Quant & Sports Modeling Platform</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">
-                <span class="logo">💻</span>
-                <span class="brand-text">Portfolio</span>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#ai-models">AI Models</a></li>
-                <li><a href="#connect">Connect</a></li>
-            </ul>
+<body id="top">
+    <div class="cosmic-background"></div>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#top" class="brand" aria-label="Kyzlo Labs home">
+                <span class="brand-mark">ΚΛ</span>
+                <span class="brand-name">Kyzlo Labs</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Hero</a></li>
+                    <li><a href="#platform">Platform</a></li>
+                    <li><a href="#architecture">Architecture</a></li>
+                    <li><a href="#sports">Sports Analytics</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#quickstart">Quick Start</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">Building AI-Powered Solutions</h1>
-                <p class="hero-subtitle">Developer, AI Enthusiast, Problem Solver</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="#connect" class="btn btn-secondary">Get in Touch</a>
+    <main>
+        <section id="hero" class="hero section">
+            <div class="container hero-grid">
+                <div class="hero-text glass">
+                    <div class="chips">
+                        <span class="chip">Quant Finance</span>
+                        <span class="chip">Sports Analytics</span>
+                        <span class="chip">Forecasting & Modeling</span>
+                        <span class="chip">Hexagonal Architecture</span>
+                    </div>
+                    <h1>Quant & modeling lab for finance and sports</h1>
+                    <p>Kyzlo Labs is an event-driven platform that separates pure strategies from infrastructure so you can ship reliable trading and forecasting systems with confidence.</p>
+                    <div class="cta-group">
+                        <a class="btn primary" href="https://github.com/your-org/kyzlo-quant" target="_blank" rel="noopener">View GitHub Repo</a>
+                        <a class="btn ghost" href="#contact">Get in touch</a>
+                    </div>
+                </div>
+                <div class="hero-card glass">
+                    <div class="card-header">
+                        <h3>Live regime snapshot</h3>
+                        <span class="pill">Event Bus</span>
+                    </div>
+                    <div class="metric-row">
+                        <span class="label">Regime</span>
+                        <span class="value">Momentum | Balanced</span>
+                    </div>
+                    <div class="metric-row">
+                        <span class="label">Risk</span>
+                        <span class="value">Drawdown guard: ON</span>
+                    </div>
+                    <div class="metric-row">
+                        <span class="label">Adapters</span>
+                        <span class="value">Alpaca · TimescaleDB · Chroma</span>
+                    </div>
+                    <div class="metric-row">
+                        <span class="label">Sports edge</span>
+                        <span class="value">+6.4% projected margin</span>
+                    </div>
+                    <div class="diagram-lines"></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section projects-section">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-grid">
-                <!-- PowerSchool Janitor -->
-                <div class="project-card">
-                    <div class="project-icon">🧹</div>
-                    <h3 class="project-title">PowerSchool Data Janitor Agent</h3>
-                    <p class="project-description">
-                        A privacy-first, deterministic data cleaning agent for PowerSchool SIS data.
-                        Follows the philosophy: "Step 1 = Clean, consistent data. Step 2+ = anything AI."
-                    </p>
-                    <div class="project-tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">AI Agent</span>
-                        <span class="tag">Data Cleaning</span>
-                        <span class="tag">FERPA Compliant</span>
-                    </div>
-                    <div class="project-features">
+        <section id="platform" class="section platform">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Platform Overview</h2>
+                    <p>Institutional-grade engine for trading, forecasting, and simulation built on ports & adapters so you can swap data sources without touching core logic.</p>
+                </div>
+                <div class="card-grid">
+                    <article class="feature-card glass">
+                        <h3>Quant Finance Engine</h3>
+                        <p>Event-driven strategies with strict risk rules and orderly execution across brokers.</p>
                         <ul>
-                            <li>✓ Deterministic cleaning rules</li>
-                            <li>✓ Schema validation</li>
-                            <li>✓ Privacy-safe LLM integration</li>
-                            <li>✓ Human review workflow</li>
+                            <li>Partitioned engine with kill switch</li>
+                            <li>Signal → risk → execution pipeline</li>
+                            <li>Live clock + market-aware scheduling</li>
+                        </ul>
+                    </article>
+                    <article class="feature-card glass">
+                        <h3>Sports Analytics Engine</h3>
+                        <p>Pluggable data ingestion for matchups, seasons, and custom metrics with forecasting hooks.</p>
+                        <ul>
+                            <li>Simulation-ready modeling layer</li>
+                            <li>Context-rich features via adapters</li>
+                            <li>Shared event bus for updates</li>
+                        </ul>
+                    </article>
+                    <article class="feature-card glass">
+                        <h3>Forecasting & Modeling</h3>
+                        <p>Domain-pure strategies that rely on ports for data, storage, and enrichment.</p>
+                        <ul>
+                            <li>Research & RAG workflows</li>
+                            <li>Versioned strategies and safeguards</li>
+                            <li>Replayable events for backtesting</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="architecture" class="section architecture">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Hexagonal Architecture</h2>
+                    <p>Domain first. Application orchestrates. Adapters connect to the outside world. Everything flows through the event bus.</p>
+                </div>
+                <div class="architecture-grid">
+                    <div class="arch-column glass">
+                        <h3>Domain</h3>
+                        <p>Pure business logic: models, events, strategies, risk rules. No I/O allowed.</p>
+                        <ul>
+                            <li>Tick, Order, Position, Fill models</li>
+                            <li>Golden Cross and momentum strategies</li>
+                            <li>Position limits, drawdown thresholds</li>
                         </ul>
                     </div>
-                    <div class="project-links">
-                        <a href="https://github.com/yourusername/PSJanitor" target="_blank" class="project-link">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                            </svg>
-                            View on GitHub
-                        </a>
+                    <div class="arch-column glass">
+                        <h3>Application</h3>
+                        <p>Event-driven orchestration with services that enforce discipline before orders move.</p>
+                        <ul>
+                            <li>EventBus pub/sub topics</li>
+                            <li>RiskService, ExecutionService</li>
+                            <li>Position tracker & kill switch</li>
+                        </ul>
+                    </div>
+                    <div class="arch-column glass">
+                        <h3>Adapters</h3>
+                        <p>Replaceable integrations for brokers, data, storage, research, and clocks.</p>
+                        <ul>
+                            <li>Alpaca broker + stream</li>
+                            <li>TimescaleDB, DuckDB, Chroma</li>
+                            <li>Alpha Vantage, GNews, Ollama</li>
+                        </ul>
                     </div>
                 </div>
+                <div class="diagram glass">
+<pre>
+       EXTERNAL WORLD (Brokers | APIs | Databases)
+                     │
+             ┌───────┴────────┐
+             │   ADAPTERS     │  Alpaca · TimescaleDB · Chroma
+             └───────┬────────┘
+                     │ Ports abstractions
+             ┌───────┴────────┐
+             │ APPLICATION    │  EventBus · Risk · Execution
+             └───────┬────────┘
+                     │ Domain events
+             ┌───────┴────────┐
+             │    DOMAIN      │  Strategies · Models · Rules
+             └────────────────┘
+</pre>
+                </div>
+            </div>
+        </section>
 
-                <!-- Additional Project Cards - Placeholder for your other projects -->
-                <div class="project-card">
-                    <div class="project-icon">🤖</div>
-                    <h3 class="project-title">Your Next Project</h3>
-                    <p class="project-description">
-                        Add your other projects here. Each card can showcase different work including
-                        web apps, APIs, machine learning models, or automation tools.
-                    </p>
-                    <div class="project-tags">
-                        <span class="tag">Tag 1</span>
-                        <span class="tag">Tag 2</span>
-                        <span class="tag">Tag 3</span>
+        <section id="sports" class="section sports">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Sports Analytics & Forecasting</h2>
+                    <p>Use the same pluggable architecture to model games, simulate seasons, and ship custom edges without rewriting infrastructure.</p>
+                </div>
+                <div class="sports-grid">
+                    <article class="feature-card glass">
+                        <h3>Matchup simulations</h3>
+                        <p>Event-driven updates push new inputs into matchup models and recompute odds instantly.</p>
+                        <ul>
+                            <li>Streams for roster/news changes</li>
+                            <li>Risk-aware bet sizing hooks</li>
+                            <li>Replay past games for calibration</li>
+                        </ul>
+                    </article>
+                    <article class="feature-card glass">
+                        <h3>Season projections</h3>
+                        <p>Partitioned engines orchestrate forecasts by league, with shared utilities for tracking performance.</p>
+                        <ul>
+                            <li>Timescale storage for histories</li>
+                            <li>Chroma + Ollama for context</li>
+                            <li>DuckDB analytics for reports</li>
+                        </ul>
+                    </article>
+                    <article class="feature-card glass">
+                        <h3>Custom metrics</h3>
+                        <p>Define metrics in the domain layer and expose them via adapters to dashboards or downstream systems.</p>
+                        <ul>
+                            <li>Port contracts keep metrics pure</li>
+                            <li>Event bus broadcasts updates</li>
+                            <li>Flexible ingestion for new feeds</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="section feature-grid-section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Feature Set</h2>
+                    <p>Built for operators who care about risk controls, data lineage, and speed.</p>
+                </div>
+                <div class="card-grid">
+                    <article class="feature-card glass iconic">
+                        <div class="icon-ring">Δ</div>
+                        <h3>Trading & Execution</h3>
+                        <ul>
+                            <li>Signal-to-order pipeline with Alpaca</li>
+                            <li>Kill switch for emergency stops</li>
+                            <li>Market-aware clock controls</li>
+                        </ul>
+                    </article>
+                    <article class="feature-card glass iconic">
+                        <div class="icon-ring">Ω</div>
+                        <h3>Risk Management</h3>
+                        <ul>
+                            <li>Position limits and drawdown guards</li>
+                            <li>Circuit breakers by strategy</li>
+                            <li>Validation before execution</li>
+                        </ul>
+                    </article>
+                    <article class="feature-card glass iconic">
+                        <div class="icon-ring">Σ</div>
+                        <h3>Data Infrastructure</h3>
+                        <ul>
+                            <li>Timescale for ticks & orders</li>
+                            <li>DuckDB for analytics and logs</li>
+                            <li>Replayable event streams</li>
+                        </ul>
+                    </article>
+                    <article class="feature-card glass iconic">
+                        <div class="icon-ring">Λ</div>
+                        <h3>Research & RAG</h3>
+                        <ul>
+                            <li>Chroma vector store with Ollama</li>
+                            <li>PDF ingest + semantic queries</li>
+                            <li>Feedback loops for ratings</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="quickstart" class="section quickstart">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Quick Start</h2>
+                    <p>Clone, configure, run. Everything else is event-driven.</p>
+                </div>
+                <div class="steps">
+                    <div class="step glass">
+                        <h3>1. Clone</h3>
+<pre><code>git clone https://github.com/your-org/kyzlo-quant.git
+cd kyzlo-quant
+python -m venv venv
+source venv/bin/activate</code></pre>
                     </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                            </svg>
-                            View on GitHub
-                        </a>
+                    <div class="step glass">
+                        <h3>2. Configure</h3>
+<pre><code>pip install -r requirements.txt
+cp .env.example .env
+# Add Alpaca, Alpha Vantage, GNews, DB, and Ollama keys</code></pre>
+                    </div>
+                    <div class="step glass">
+                        <h3>3. Run</h3>
+<pre><code>docker-compose up -d
+python main.py  # starts trading engine</code></pre>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- AI Models Section -->
-    <section id="ai-models" class="section ai-models-section">
-        <div class="container">
-            <h2 class="section-title">AI Models & Tools</h2>
-            <div class="models-grid">
-                <div class="model-card">
-                    <div class="model-icon">🧠</div>
-                    <h3>Machine Learning Models</h3>
-                    <p>Explore my collection of trained models, fine-tuned LLMs, and AI experiments.</p>
-                    <a href="#" class="btn btn-outline">View Models</a>
+        <section id="about" class="section about">
+            <div class="container about-grid">
+                <div class="about-text glass">
+                    <h2>About Kyzlo Labs</h2>
+                    <p>Kyzlo Labs is built by Clark Kitchen to give quants and operators a dependable base: domain-pure strategies, event-driven orchestration, and adapters for every data and execution path.</p>
+                    <p>We combine the rigor of hexagonal architecture with a bias toward shipping production-ready trading and sports analytics systems.</p>
                 </div>
-                <div class="model-card">
-                    <div class="model-icon">📊</div>
-                    <h3>Data Science Projects</h3>
-                    <p>Analysis notebooks, visualization dashboards, and data-driven insights.</p>
-                    <a href="#" class="btn btn-outline">Explore Notebooks</a>
-                </div>
-                <div class="model-card">
-                    <div class="model-icon">⚡</div>
-                    <h3>AI Agents</h3>
-                    <p>Autonomous agents, workflow automation, and intelligent task orchestration.</p>
-                    <a href="#" class="btn btn-outline">See Agents</a>
+                <div class="about-links glass">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="https://github.com/your-org/kyzlo-quant" target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a href="https://x.com" target="_blank" rel="noopener">X / Twitter</a></li>
+                        <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+                    </ul>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Connect Section -->
-    <section id="connect" class="section connect-section">
-        <div class="container">
-            <h2 class="section-title">Let's Connect</h2>
-            <p class="section-subtitle">Find me across the web and reach out!</p>
-            <div class="social-links">
-                <a href="https://github.com/yourusername" target="_blank" class="social-card github">
-                    <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                    </svg>
-                    <h3>GitHub</h3>
-                    <p>Check out my repositories</p>
-                </a>
-                <a href="https://discord.gg/yourserver" target="_blank" class="social-card discord">
-                    <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
-                    </svg>
-                    <h3>Discord</h3>
-                    <p>Join the community</p>
-                </a>
-                <a href="https://huggingface.co/yourusername" target="_blank" class="social-card huggingface">
-                    <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-5-9h10v2H7z"/>
-                    </svg>
-                    <h3>AI Models</h3>
-                    <p>Explore my models</p>
-                </a>
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Contact</h2>
+                    <p>Tell us about your trading or analytics stack. We’ll share how Kyzlo Labs can plug in.</p>
+                </div>
+                <div class="contact-grid">
+                    <form id="contact-form" class="glass" novalidate>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="What are you building?" required></textarea>
+
+                        <button type="submit" class="btn primary full">Send message</button>
+                    </form>
+                    <div class="contact-info glass">
+                        <h3>Direct email</h3>
+                        <p>Prefer email? Reach us at <a href="mailto:hello@kyzlolabs.com">hello@kyzlolabs.com</a>.</p>
+                        <div class="note">In production, messages route through secure infrastructure.</div>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <p>&copy; 2024 Portfolio. Built with ❤️ and deployed on Netlify</p>
-            <div class="footer-links">
-                <a href="#projects">Projects</a>
-                <a href="#ai-models">AI Models</a>
-                <a href="#connect">Connect</a>
-            </div>
+        <div class="container footer-grid">
+            <span>© <span id="year"></span> Kyzlo Labs. Built with precision.</span>
+            <a href="#top" class="back-to-top">Back to top ↑</a>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="scripts.js"></script>
 </body>
 </html>
